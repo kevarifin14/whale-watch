@@ -1,0 +1,13 @@
+{
+  "name": "whale-watch",
+  "version": "1.0.0",
+  "description": "WhaleWatch - Monitor top holders of any token and track smart money moves",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "track": "node index.js track",
+    "watch": "node index.js --watch"
+  },
+  "keywords": ["solana", "whale", "tracker", "smart-money", "moonpay"],
+  "license": "MIT"
+}
